@@ -1,0 +1,5 @@
+- [Configuration system for Enterprise Components](../Configuration-system-for-Enterprise-Components)
+- [Managing system structure (system.cfg)](../Managing-system-structure-(system.cfg))
+- [Working with data models (dataflow.cfg)](../Working-with-data-models-(dataflow.cfg))
+- [User access and security settings (access.cfg)](../User-access-and-security-settings-(access.cfg))
+- [Historical data recovery from the journal files](../Historical-data-recovery-from-the-journal-files)

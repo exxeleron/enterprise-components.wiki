@@ -1,0 +1,3 @@
+- [Overview of the configuration concept](../wiki/Overview-of-the-configuration-concept)
+- [Understanding configuration file (`*.cfg`) and `qsd` file (`*.qsd`) correlation](../wiki/Understanding-configuration-file-(*.cfg)-and-qsd-file-(*.qsd)-correlation)
+- [Available data types](../wiki/Available-data-types)
