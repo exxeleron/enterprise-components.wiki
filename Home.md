@@ -1,4 +1,4 @@
-# Welcome to the enterprise-components wiki!
+# Enterprise Components
 
 ## Tutorial
 - [Lesson 1](../wiki/Lesson-1) - basic system
