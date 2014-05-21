@@ -230,3 +230,5 @@ time         | sym     | price              | size
 ![Summary](https://github.com/exxeleron/enterprise-components/raw/master/tutorial/Lesson01/summary_Lesson01.png)
 
 [:arrow_backward:](../wiki/Troubleshooting) | [:arrow_forward:](../wiki/Lesson-2)
+
+<sub>[Super Mono Icons](http://files.softicons.com/download/toolbar-icons/super-mono-sticker-icons-by-double-j-design/readme.txt) by [Double-J Design](http://www.doublejdesign.co.uk/) / [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/)</sub>
