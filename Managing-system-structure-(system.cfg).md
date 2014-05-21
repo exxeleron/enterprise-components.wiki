@@ -1,4 +1,4 @@
-There are few easy steps that need to be taken when adding a new component (based on an existing
+There a are few easy steps that need to be taken when adding a new component (based on an existing
 component definition; in the example below `accessPoint` schema is used) to the existing Enterprise
 Components’ infrastructure.
 
