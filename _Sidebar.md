@@ -2,9 +2,9 @@
   - [Introduction](Introduction)
   - [Installation](Installation)
   - [Troubleshooting](Troubleshooting)
-  - [Lesson 1](Lesson-1) - basic system
-  - [Lesson 2](Lesson-2) - adding `quote` table 
-  - [Lesson 3](Lesson-3) - storing data in `hdb`
+  - [Lesson 1](Lesson-1)
+  - [Lesson 2](Lesson-2)
+  - [Lesson 3](Lesson-3)
 
 - Usage
   - [Overview](Overview)
