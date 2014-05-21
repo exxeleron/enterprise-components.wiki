@@ -11,7 +11,7 @@
 - [Lesson 3](../wiki/Lesson-3) - storing data in `hdb`
 
 ## Code
-- [Coding guidelines](../Exxeleron-q-coding-conventions) - brief introduction
+- [Coding guidelines](../wiki/Exxeleron-q-coding-conventions) - brief introduction
 - [API](../wiki/Documenting-q-code) - documenting q code
 
 ## Usage
