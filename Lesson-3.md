@@ -38,63 +38,70 @@ Our configuration files can be found in `ec/tutorial/Lesson03/etc`. If you recal
 
 ### `system.cfg`
 
-In [Lesson 1](../wiki/Lesson-1) we've already seen how components are created: by adding relevant sub-sections (or parameters) for each component. It's no different in this case - including `hdb` is simply done by adding few lines:
+In [Lesson 2](../wiki/Lesson-2) we've already seen how components are created: by adding relevant sub-sections (or parameters) for each component. It's no different in this case - including `hdb` is simply done by adding few lines:
 
-<pre>
-             Lesson 1                           Lesson 3
-           
- 1. [group:core]                   |  1. [group:core]                      
- 2.                                |  2.                                   
- 3.   [[core.gen]]                 |  3.   [[core.gen]]                    
- 4.     command = "q gen.q"        |  4.     command = "q gen.q"           
- 5.     type = q:mock/gen          |  5.     type = q:mock/gen             
- 6.     port = ${basePort} + 9     |  6.     port = ${basePort} + 9        
- 7.     memCap = 5000              |  7.     memCap = 5000                 
- 8.     cfg.dst = core.tick        |  8.     cfg.dst = core.tick           
- 9.                                |  9.                                   
-10. [[core.tick]]                  | 10.   [[core.tick]]                   
-11.   command = "q tickHF.q"       | 11.     command = "q tickHF.q"        
-12.   type = q:tickHF/tickHF       | 12.     type = q:tickHF/tickHF        
-13.   port = ${basePort} + 10      | 13.     port = ${basePort} + 10       
-14.   memCap = 5000                | 14.     memCap = 5000                 
-15.                                | 15.                                   
-16.  [[core.rdb]]                  | 16.   [[core.rdb]]                    
-17.    command = "q rdb.q"         | 17.     command = "q rdb.q"           
-18.    type = q:rdb/rdb            | 18.     type = q:rdb/rdb              
-19.    port = ${basePort} + 11     | 19.     port = ${basePort} + 11       
-20.    memCap = 10000              | 20.     memCap = 10000                
-21.                                | 21.                                   
-22.                                | 22.   <u><b>[[core.hdb]]</b></u>                   # Component named 'core.hdb'
-23.                                | 23.                                  #       historical database
-24.                                | 24.     <u><b>command = "q hdb.q"</b></u>          # command line string to start q process 
-25.                                | 25.     <u><b>type = q:hdb/hdb</b></u>             # q component of type 'hdb' from package 'hdb' 
-26.                                | 26.     <u><b>port = ${basePort} + 12</b></u>      # q process port, based on ${basePort}  
-27.                                | 27.     <u><b>memCap = 10000</b></u>               # q process memory cap in MB (-w q option)
-</pre>
+```diff
+Index: system.cfg
+===================================================================
+--- system.cfg     (Lesson 2)
++++ system.cfg     (Lesson 3)
+   1. [group:core]                   
+   2.                                
+   3.   [[core.gen]]                 
+   4.     command = "q gen.q"        
+   5.     type = q:mock/gen          
+   6.     port = ${basePort} + 9     
+   7.     memCap = 5000              
+   8.     cfg.dst = core.tick        
+   9.                                
+  10. [[core.tick]]                  
+  11.   command = "q tickHF.q"       
+  12.   type = q:tickHF/tickHF       
+  13.   port = ${basePort} + 10      
+  14.   memCap = 5000                
+  15.                                
+  16.  [[core.rdb]]                  
+  17.    command = "q rdb.q"         
+  18.    type = q:rdb/rdb             
+  19.    port = ${basePort} + 11     
+  20.    memCap = 10000              
+  21.                                
++ 22.  [[core.hdb]]                   # Component named 'core.hdb'
++ 23.                                 #       historical database
++ 24.    command = "q hdb.q"          # command line string to start q process 
++ 25.    type = q:hdb/hdb             # q component of type 'hdb' from package 'hdb' 
++ 26.    port = ${basePort} + 12      # q process port, based on ${basePort}  
++ 27.    memCap = 10000               # q process memory cap in MB (-w q option)
+
+```
 
 ### `dataflow.cfg`
 
 Since data flow is extended (from data generator to `tick`, `rdb` and finally to `hdb`) we also need to update `dataflow.cfg` file. Let's compare template definition from [Lesson 2](../wiki/Lesson-2) with the same section from file `dataflow.cfg` for this lesson:
 
-<pre>
-              Lesson 2                        Lesson 3
-
- 1. [template:marketData]       |  1. [template:marketData]
- 2.                             |  2.
- 3.   [[core.gen]]              |  3.   [[core.gen]]
- 4.     period = 5000           |  4.     period = 5000
- 5.     pkgSize = 10            |  5.     pkgSize = 10
- 6.                             |  6.
- 7.   [[core.tick]]             |  7.   [[core.tick]]
- 8.                             |  8.
- 9.   [[core.rdb]]              |  9.   [[core.rdb]]                  # Collect intraday updates for trade table
-10.     subSrc = core.tick      | 10.     subSrc = core.tick          #  source server for the data - pointing to core.tick
-11.     <u><b>hdbConn = NULL</b></u>          | 11.     <u><b>hdbConn = core.hdb</b></u>          #  store the data in core.hdb  
-12.     eodClear = TRUE         | 12.     eodClear = TRUE             #  clear trade table at the end of the day
-13.     <u><b>eodPerform = FALSE</b></u>      | 13.     <u><b>eodPerform = TRUE</b></u>           #  store tables at the end of the day
-14.                             | 14.
-15.                             | 15.   <u><b>[[core.hdb]]</b></u>                  # Store historical data
-</pre>
+```diff
+Index: dataflow.cfg
+===================================================================
+--- dataflow.cfg     (Lesson 2)
++++ dataflow.cfg     (Lesson 3)
+   1. [template:marketData]
+   2. 
+   3.   [[core.gen]]
+   4.     period = 5000
+   5.     pkgSize = 10
+   6.
+   7.   [[core.tick]]
+   8.
+   9.   [[core.rdb]]                  # Collect intraday updates for trade table
+  10.     subSrc = core.tick          # source server for the data - pointing to core.tick
+- 11.     hdbConn = NULL              # no hdb in current system setup
++ 11.     hdbConn = core.hdb          # store the data in core.hdb  
+  12.     eodClear = TRUE             # clear trade table at the end of the day
+- 13.     eodPerform = FALSE          # don't store tables at the end of the day  
++ 13.     eodPerform = TRUE           # store tables at the end of the day
+  14.
++ 15.   [[core.hdb]]                  # Hdb component - keeping historical data
+```
 
 Important lines in both of these snippets are:
 - `11` - where we specify which component is our historical database
