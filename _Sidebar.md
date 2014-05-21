@@ -1,20 +1,28 @@
-- [Home](Home)
-- [Overview](Overview)
-- [High level system architecture](High-level-system-architecture)
-- [Functional Components](Functional-Components)
+- Tutorial
+  - [Introduction](Introduction)
+  - [Installation](Installation)
+  - [Troubleshooting](Troubleshooting)
+  - [Lesson 1](Lesson-1) - basic system
+  - [Lesson 2](Lesson-2) - adding `quote` table 
+  - [Lesson 3](Lesson-3) - storing data in `hdb`
+
+- Usage
+  - [Overview](Overview)
+  - [High level system architecture](High-level-system-architecture)
+  - [Functional Components](Functional-Components)
     - [Data entry points](Data-entry-points)
     - [Data distribution](Data-distribution)
     - [Data processing and storage](Data-processing-and-storage)
     - [Data access](Data-access)
     - [System maintenance](System-maintenance)
     - [Monitor server](Monitor-server)
-- [Common tasks](Common-tasks)
+  - [Common tasks](Common-tasks)
     - [Configuration system for Enterprise Components](Configuration-system-for-Enterprise-Components)
     - [Managing system structure (system.cfg)](Managing-system-structure-(system.cfg))
     - [Working with data models (dataflow.cfg)](Working-with-data-models-(dataflow.cfg))
     - [User access and security settings (access.cfg)](User-access-and-security-settings-(access.cfg))
     - [Historical data recovery from the journal files](Historical-data-recovery-from-the-journal-files)
-- [Best practices](Best-practices)
+  - [Best practices](Best-practices)
     - [Setting up monitor services](Setting-up-monitor-services)
     - [Logging in Enterprise Components](Logging-in-Enterprise-Components)
     - [Artifact housekeeping](Artifact-housekeeping)

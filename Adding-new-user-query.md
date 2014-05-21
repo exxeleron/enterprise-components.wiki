@@ -43,6 +43,6 @@ After saving to a file (for example `demoQuery.q`), newly defined function can b
 ```
 
 Access to the newly defined interface should be granted as described in section
-[Configuring users and/or group](../Configuring-users-and-or-groups).
+[Configuring users and/or group](../wiki/Configuring-users-and-or-groups).
 
-Next: [Generating user password](../Generating-user-password)
+Next: [Generating user password](../wiki/Generating-user-password)

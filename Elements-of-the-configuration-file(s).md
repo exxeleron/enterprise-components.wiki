@@ -13,9 +13,9 @@ cfg.timeout = <type(INT), default(1000)>
 ```
 
 - `type` – mandatory part; it is an equivalent of the standard data type declaration; (please see
-  [Available data types](../Available-data-types) for a list of
+  [Available data types](../wiki/Available-data-types) for a list of
   all available data types);
 - `default` – optional; default value to be used if variable definition is not present in
   appropriate configuration file
 
-Next: [Configuration files (*.cfg)](../Configuration-file-(*.cfg))
+Next: [Configuration files (*.cfg)](../wiki/Configuration-file-(*.cfg))

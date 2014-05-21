@@ -57,13 +57,13 @@ configuration fields and appropriate values can be found in schema files.
 +-------------------------------------------+----------------------------------------------+
 ```
 
-Please refer to (Generating user password)[../Generating-user-password] for more details on password
+Please refer to (Generating user password)[../wiki/Generating-user-password] for more details on password
 generation.
 
 > **Note:**
 >
 > Changes in `access.cfg` file have to be applied to the system using `authentication/refreshUFiles`
-> utility (See (Refreshing permissions’ settings)[../Refreshing-permissions%E2%80%99-settings]).
+> utility (See (Refreshing permissions’ settings)[../wiki/Refreshing-permissions%E2%80%99-settings]).
 
 `auditView` - settings log additional information to the component’s log file. Depending on the
 settings, log messages may look like:
@@ -85,4 +85,4 @@ settings, log messages may look like:
 +-------------------+----------------------------------------------------------------------------------------------------------------+
 ```
 
-Next: [Adding new user query](../Adding-new-user-query)
+Next: [Adding new user query](../wiki/Adding-new-user-query)

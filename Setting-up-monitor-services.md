@@ -54,6 +54,4 @@ code querying admin components for `sysStatus` table. For example:
 > **Note:**
 > 
 > `admin.accessPoint` has to be configured with proper connections in `cfg.serverAux` variable in
-> `system.cfg` file. For more details please refer to proper `qsd` files’ documentation in
-> Enterprise Components 3.0 Developers' Documentation (AccessPoint->accessPoint.qsd).  (**TODO -> 
-> link it**)
+> `system.cfg` file. For more details please refer to proper `qsd` files’ in-code documentation.

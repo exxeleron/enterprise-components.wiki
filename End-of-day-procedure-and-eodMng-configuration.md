@@ -8,6 +8,6 @@ description please refer to Enterprise Components 3.0 Developers' Documentation
 
 Following sections describe end-of-day procedure in more detail:
 
-- [Testing the end-of-day procedure](../Testing-the-end-of-day-procedure)
-- [hdb housekeeping](../hdb-housekeeping)
-- [hdb synchronization](../hdb-synchronization)
+- [Testing the end-of-day procedure](../wiki/Testing-the-end-of-day-procedure)
+- [hdb housekeeping](../wiki/hdb-housekeeping)
+- [hdb synchronization](../wiki/hdb-synchronization)

@@ -10,4 +10,4 @@ Your new password is: 0x6160e6574666
 
 New password (`0x6160e6574666`) should be later placed in `access.cfg` file.
 
-Next: [Configuring users and/or groups](../Configuring-users-and-or-groups)
+Next: [Configuring users and/or groups](../wiki/Configuring-users-and-or-groups)

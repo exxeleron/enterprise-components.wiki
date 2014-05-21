@@ -140,4 +140,4 @@ example, in case of the `dataflow.cfg` (parameters for the `table` sections) thi
   additional variable and schema definitions in the corresponding file schema file (e.g. `rdb.qsd`,
   `feedCsv.qsd`, etc.).
 
-Next: [Available data types](../Available-data-types)
+Next: [Available data types](../wiki/Available-data-types)
