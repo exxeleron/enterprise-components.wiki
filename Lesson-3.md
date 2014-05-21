@@ -32,17 +32,11 @@ In this lesson we will expand system from [Lesson 2](../wiki/Lesson-2#components
 
 Our configuration files can be found in `ec/tutorial/Lesson03/etc`. If you recall from previous lessons, adding component requires us to include its details in `system.cfg` file. `dataflow.cfg` on the other hand needs to be updated to show what's happening with the data.
 
-> Hint:
-
-> It helps to diff *.cfg files from this lesson with files from previous lesson - that way any changes / extensions will be clearly visible.
-
 ### `system.cfg`
 
-In [Lesson 2](../wiki/Lesson-2) we've already seen how components are created: by adding relevant sub-sections (or parameters) for each component. It's no different in this case - including `hdb` is simply done by adding few lines:
+In [Lesson 1](../wiki/Lesson-1) we've already seen how components are created: by adding relevant sub-sections (or parameters) for each component. It's no different in this case - including `hdb` is simply done by adding few lines:
 
 ```diff
-Index: system.cfg
-===================================================================
 --- system.cfg     (Lesson 2)
 +++ system.cfg     (Lesson 3)
    1. [group:core]                   
@@ -72,7 +66,6 @@ Index: system.cfg
 + 25.    type = q:hdb/hdb             # q component of type 'hdb' from package 'hdb' 
 + 26.    port = ${basePort} + 12      # q process port, based on ${basePort}  
 + 27.    memCap = 10000               # q process memory cap in MB (-w q option)
-
 ```
 
 ### `dataflow.cfg`
@@ -80,8 +73,6 @@ Index: system.cfg
 Since data flow is extended (from data generator to `tick`, `rdb` and finally to `hdb`) we also need to update `dataflow.cfg` file. Let's compare template definition from [Lesson 2](../wiki/Lesson-2) with the same section from file `dataflow.cfg` for this lesson:
 
 ```diff
-Index: dataflow.cfg
-===================================================================
 --- dataflow.cfg     (Lesson 2)
 +++ dataflow.cfg     (Lesson 3)
    1. [template:marketData]
@@ -103,7 +94,7 @@ Index: dataflow.cfg
 + 15.   [[core.hdb]]                  # Hdb component - keeping historical data
 ```
 
-Important lines in both of these snippets are:
+Important lines in this snippet are:
 - `11` - where we specify which component is our historical database
 - `13` - where we say that end of day processing should take place 
 - `15` - where `hdb` is defined
