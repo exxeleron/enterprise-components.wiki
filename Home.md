@@ -17,7 +17,7 @@
 ## Usage
 
 - [Overview](../wiki/Overview)
-- [High level system architecture](../wiki/High-level-system-architecture-%5BTO-REVIEW%5D)
+- [High level system architecture](../wiki/High-level-system-architecture)
 - [Functional Components](../wiki/Functional-Components)
   - [Data entry points](../wiki/Data-entry-points)
   - [Data distribution](../wiki/Data-distribution)
