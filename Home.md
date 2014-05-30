@@ -2,13 +2,12 @@
 
 [**Download DemoSystem**](http://www.devnet.de/fileadmin/downloads/ec_v3.0.0_DemoSystem_Linux32bit_Lessons_1-3.tgz)
 
-## Tutorial
-- [Introduction](../wiki/Introduction)
-- [Installation](../wiki/Installation)
-- [Troubleshooting](../wiki/Troubleshooting)
-- [Lesson 1](../wiki/Lesson-1) - basic system
-- [Lesson 2](../wiki/Lesson-2) - adding `quote` table 
-- [Lesson 3](../wiki/Lesson-3) - storing data in `hdb`
+## [Tutorial](../tree/master/tutorial)
+- [Installation](../tree/master/tutorial/Installation.md)
+- [Troubleshooting](../tree/master/tutorial/Troubleshooting_linux.md)
+- [Lesson 1](../tree/master/tutorial/Lesson01/) - basic system
+- [Lesson 2](../tree/master/tutorial/Lesson02/) - adding `quote` table 
+- [Lesson 3](../tree/master/tutorial/Lesson03/) - storing data in `hdb`
 
 ## Code
 - [Coding guidelines](../wiki/Exxeleron-q-coding-conventions) - brief introduction

@@ -1,10 +1,9 @@
-- Tutorial
-  - [Introduction](Introduction)
-  - [Installation](Installation)
-  - [Troubleshooting](Troubleshooting)
-  - [Lesson 1](Lesson-1)
-  - [Lesson 2](Lesson-2)
-  - [Lesson 3](Lesson-3)
+- [Tutorial](../tree/master/tutorial)
+  - [Installation](../tree/master/tutorial/Installation.md)
+  - [Troubleshooting](../tree/master/tutorial/Troubleshooting_linux.md)
+  - [Lesson 1](../tree/master/tutorial/Lesson01/)
+  - [Lesson 2](../tree/master/tutorial/Lesson02/)
+  - [Lesson 3](../tree/master/tutorial/Lesson03/)
 
 - Usage
   - [Overview](Overview)
