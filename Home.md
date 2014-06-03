@@ -1,6 +1,6 @@
 ## Enterprise Components
 
-[**Download DemoSystem**](http://www.devnet.de/fileadmin/downloads/ec_v3.0.0_DemoSystem_Linux32bit_Lessons_1-3.tgz)
+[**Download DemoSystem**](https://github.com/exxeleron/enterprise-components/releases)
 
 ## [Tutorial](../tree/master/tutorial)
 - [Installation](../tree/master/tutorial/Installation.md)
@@ -8,6 +8,7 @@
 - [Lesson 1](../tree/master/tutorial/Lesson01/) - basic system
 - [Lesson 2](../tree/master/tutorial/Lesson02/) - adding `quote` table 
 - [Lesson 3](../tree/master/tutorial/Lesson03/) - storing data in `hdb`
+- [Lesson 4](../tree/master/tutorial/Lesson04/) - user queries
 
 ## Code
 - [Coding guidelines](../wiki/Exxeleron-q-coding-conventions) - brief introduction
