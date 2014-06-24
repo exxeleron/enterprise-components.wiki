@@ -4,6 +4,8 @@
   - [Lesson 1](../tree/master/tutorial/Lesson01/)
   - [Lesson 2](../tree/master/tutorial/Lesson02/)
   - [Lesson 3](../tree/master/tutorial/Lesson03/)
+  - [Lesson 4](../tree/master/tutorial/Lesson04/)
+  - [Lesson 5](../tree/master/tutorial/Lesson05/)
 
 - Usage
   - [Overview](Overview)

@@ -9,6 +9,7 @@
 - [Lesson 2](../tree/master/tutorial/Lesson02/) - adding `quote` table 
 - [Lesson 3](../tree/master/tutorial/Lesson03/) - storing data in `hdb`
 - [Lesson 4](../tree/master/tutorial/Lesson04/) - user queries
+- [Lesson 5](../tree/master/tutorial/Lesson05/) - authentication and authorization
 
 ## Code
 - [Coding guidelines](../wiki/Exxeleron-q-coding-conventions) - brief introduction
